@@ -64,7 +64,7 @@ https://github.com/etbrooks15/saas-data-pipeline
 ## 🤝 Connect With Me
 
 - **GitHub:** https://github.com/etbrooks15  
-- **(Optional)** LinkedIn: *Say the word and I’ll help craft it*
+- **LinkedIn** https://www.linkedin.com/in/erik-brooks15/
 
 ---
 
